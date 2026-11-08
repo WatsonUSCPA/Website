@@ -1,9 +1,23 @@
 {
   "source": "https://note.com/wtcajptc",
-  "updatedAt": "2026-10-31T23:50:01.596Z",
+  "updatedAt": "2026-11-08T00:02:41.521Z",
   "count": 360,
-  "totalCount": 386,
+  "totalCount": 388,
   "articles": [
+    {
+      "title": "日本で余った外国税額控除は、税金ゼロの国の所得で使い切れるか〜バスケット・FEIE・NIITの落とし穴〜",
+      "url": "https://note.com/wtcajptc/n/nd53ecab03bb0",
+      "publishAt": "2026-11-07T01:14:31+09:00",
+      "eyecatch": "https://assets.st-note.com/production/uploads/images/330912934/rectangle_large_type_2_7bea9f0e11e70da088d83542d84b5b41.png?fit=bounds&quality=85&width=1280",
+      "hashtags": []
+    },
+    {
+      "title": "生まれながらの二重国籍なら出国税はかからない？Exit Taxの例外と落とし穴",
+      "url": "https://note.com/wtcajptc/n/n1f24059645ef",
+      "publishAt": "2026-11-03T02:08:50+09:00",
+      "eyecatch": "https://assets.st-note.com/production/uploads/images/330904545/rectangle_large_type_2_31eb6c06cf3b3170d74f15b525688039.png?fit=bounds&quality=85&width=1280",
+      "hashtags": []
+    },
     {
       "title": "【判例解説】Tax Home（税務上の本拠地）とは何か ― 単身赴任のJAL機長が逆転勝訴したJones判決",
       "url": "https://note.com/wtcajptc/n/n73c69b0f5162",
@@ -2593,29 +2607,6 @@
         "#アメリカ",
         "#情報発信",
         "#税金"
-      ]
-    },
-    {
-      "title": "#11【Tax Return】S corp設立による節税",
-      "url": "https://note.com/wtcajptc/n/nf645f1510c18",
-      "publishAt": "2024-11-24T04:55:03+09:00",
-      "eyecatch": null,
-      "hashtags": [
-        "#ビジネス",
-        "#アメリカ",
-        "#税金"
-      ]
-    },
-    {
-      "title": "#10【Tax Return】ドナーアドバイスドファンド（DAF）の活用方法：寄付を最大限に活かすために",
-      "url": "https://note.com/wtcajptc/n/nc5209044f42b",
-      "publishAt": "2024-11-23T01:22:28+09:00",
-      "eyecatch": "https://assets.st-note.com/production/uploads/images/162635467/rectangle_large_type_2_347c1cfa01effa4288c09eb0a74f79b9.png?fit=bounds&quality=85&width=1280",
-      "hashtags": [
-        "#アメリカ",
-        "#税金",
-        "#確定申告",
-        "#ビザ"
       ]
     }
   ]
