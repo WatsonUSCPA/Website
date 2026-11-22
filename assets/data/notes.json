@@ -1,9 +1,23 @@
 {
   "source": "https://note.com/wtcajptc",
-  "updatedAt": "2026-11-15T00:28:07.012Z",
+  "updatedAt": "2026-11-22T00:45:11.200Z",
   "count": 360,
-  "totalCount": 390,
+  "totalCount": 392,
   "articles": [
+    {
+      "title": "【判例解説】1ドルも受け取っていないのに11万ドルの所得？終身保険の失効で課税、でもペナルティは消えた話",
+      "url": "https://note.com/wtcajptc/n/nfa5065072d62",
+      "publishAt": "2026-11-21T05:08:42+09:00",
+      "eyecatch": "https://assets.st-note.com/production/uploads/images/333476586/rectangle_large_type_2_6bd5c71486994237924f0855943fb221.png?fit=bounds&quality=85&width=1280",
+      "hashtags": []
+    },
+    {
+      "title": "海外の家賃を除外できる「Foreign Housing Exclusion」とは？東京は上限が違う、国・都市別ルールと落とし穴",
+      "url": "https://note.com/wtcajptc/n/nda34c5db5394",
+      "publishAt": "2026-11-17T02:16:23+09:00",
+      "eyecatch": "https://assets.st-note.com/production/uploads/images/325673099/rectangle_large_type_2_efc629ad9c17333f39248240110b2c1e.jpeg?fit=bounds&quality=85&width=1280",
+      "hashtags": []
+    },
     {
       "title": "日本の不動産で貯まった外国税額控除は、税金の安い国の不動産で使える〜売却後の買い替えで使い切る条件〜",
       "url": "https://note.com/wtcajptc/n/n247803f19ddf",
@@ -2573,30 +2587,6 @@
       "hashtags": [
         "#日本",
         "#米国"
-      ]
-    },
-    {
-      "title": "アメリカ留学中の収入に関する税務リスク：学生ビザでの情報発信とその代償",
-      "url": "https://note.com/wtcajptc/n/nd41595746014",
-      "publishAt": "2024-11-30T11:08:04+09:00",
-      "eyecatch": "https://assets.st-note.com/production/uploads/images/163009940/rectangle_large_type_2_8dae5d240e0271a617401c4a561021fe.png?fit=bounds&quality=85&width=1280",
-      "hashtags": [
-        "#アメリカ",
-        "#留学",
-        "#収入",
-        "#申告"
-      ]
-    },
-    {
-      "title": "家を買いたい。でも、買えない。",
-      "url": "https://note.com/wtcajptc/n/n20662c848e14",
-      "publishAt": "2024-11-30T06:56:01+09:00",
-      "eyecatch": "https://assets.st-note.com/production/uploads/images/163150971/rectangle_large_type_2_6d923bc5309842032deb7a914033996a.png?fit=bounds&quality=85&width=1280",
-      "hashtags": [
-        "#アメリカ",
-        "#購入",
-        "#ローン",
-        "#計算"
       ]
     }
   ]
