@@ -385,7 +385,51 @@ p a:not(.btn):not(.contact-cta), li a:not(.btn):not(.contact-cta), dd a, .privac
 /* ---------- Simple home: entry doors (home JP/EN, consult/, request/) ---------- */
 .ws-actions { margin-left: auto; }
 .hero-simple { padding: 4rem 0 3.5rem; }
-.doors-title { font-size: 0.95rem; font-weight: 600; margin: 2.25rem 0 0.9rem; color: var(--text); }
+.hero-simple .lede { margin-bottom: 1.25rem; }
+.hero-alert {
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+  max-width: 40rem;
+  margin: 0;
+  padding: 0.95rem 1.1rem;
+  background: #fef2f2;
+  border: 1px solid #f0b4b4;
+  border-left: 4px solid #c62828;
+  border-radius: var(--radius);
+  color: #7f1d1d;
+}
+.hero-alert-icon {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.45rem;
+  height: 1.45rem;
+  margin-top: 0.1rem;
+  border-radius: 50%;
+  background: #c62828;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.hero-alert-body { min-width: 0; flex: 1; }
+.hero-alert-body p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: #7f1d1d;
+}
+.hero-alert-body p + p { margin-top: 0.2rem; }
+.hero-alert-label {
+  margin: 0 0 0.2rem !important;
+  font-size: 0.75rem !important;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #c62828 !important;
+}
+.doors-title { font-size: 0.95rem; font-weight: 600; margin: 1.75rem 0 0.9rem; color: var(--text); }
 .doors { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
 .doors-2 { grid-template-columns: repeat(2, 1fr); max-width: 44rem; }
 .door {
